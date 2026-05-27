@@ -143,3 +143,4 @@ def test_validate_data(title, category, likes, expected_res):
     collection = MemeCollection()
     res = collection.add_meme(title, category, likes)
     assert res == expected_res, f"{expected_res}"
+    

@@ -55,3 +55,4 @@ class MemeCollection:
 
     def clear(self):
         self.memes.pop() # Поп удаляет последний элемент
+        
